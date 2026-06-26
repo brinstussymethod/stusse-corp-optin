@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMS Reminders Opt-In — Stusse-Corp</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.1rem; margin-top: 32px; }
+    .consent { background: #f4f4f4; border-left: 4px solid #0066cc; padding: 16px; border-radius: 6px; margin: 24px 0; }
+    label { display: block; margin: 16px 0; }
+    input[type="text"], input[type="tel"] { padding: 6px; width: 100%; max-width: 280px; }
+    button { padding: 8px 16px; font-size: 1rem; cursor: pointer; }
+    footer { margin-top: 40px; font-size: 0.85rem; color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Stusse-Corp — Text Reminder Sign-Up</h1>
+  <p>Members of Stusse-Corp can opt in to receive task and event reminders by text message (SMS).</p>
+
+  <form onsubmit="event.preventDefault(); alert('Thanks! A Stusse-Corp officer will add your number.');">
+    <label>Name:
+      <input type="text" name="name" required>
+    </label>
+    <label>Mobile number:
+      <input type="tel" name="phone" placeholder="+1 310 555 0123" required>
+    </label>
+    <label>
+      <input type="checkbox" name="consent" required>
+      I agree to receive SMS task and event reminders from Stusse-Corp.
+      Message frequency varies. Message &amp; data rates may apply.
+      Reply STOP to opt out, HELP for help.
+    </label>
+    <button type="submit">Sign me up</button>
+  </form>
+
+  <div class="consent">
+    <strong>Consent:</strong> By submitting your number you agree to receive SMS task and event
+    reminders from Stusse-Corp. Message frequency varies. Message and data rates may apply.
+    Reply <strong>STOP</strong> to unsubscribe or <strong>HELP</strong> for help.
+  </div>
+
+  <h2>Privacy</h2>
+  <p>
+    Stusse-Corp uses your phone number only to send you club task and event reminders.
+    We never sell or share your number with third parties. To stop receiving messages,
+    reply STOP to any text, and your number will be removed.
+  </p>
+
+  <footer>
+    Stusse-Corp · SMS reminder program · Contact a club officer with any questions.
+  </footer>
+</body>
+</html>
